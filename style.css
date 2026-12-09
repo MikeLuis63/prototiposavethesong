@@ -1,0 +1,169 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+body {
+  background-color: #121212;
+  color: #f0f0f0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  font-size: 2rem;
+  color: #1DB954; /* verde Spotify */
+}
+
+header p {
+  color: #b3b3b3;
+}
+
+main {
+  width: 100%;
+  max-width: 900px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+}
+
+/* Arena */
+#arena {
+  width: 100%;
+  text-align: center;
+}
+
+#rodada-titulo {
+  margin-bottom: 20px;
+  font-size: 1.4rem;
+  color: #fff;
+}
+
+.confronto {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Cards das músicas */
+.card-musica {
+  background-color: #1e1e1e;
+  border-radius: 12px;
+  padding: 16px;
+  width: 280px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  border: 2px solid transparent;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.card-musica:hover {
+  transform: scale(1.03);
+  border-color: #1DB954;
+  box-shadow: 0 0 15px rgba(29, 185, 84, 0.4);
+}
+
+.card-musica h3 {
+  font-size: 1rem;
+  text-align: center;
+  color: #fff;
+}
+
+.card-musica p {
+  font-size: 0.85rem;
+  color: #b3b3b3;
+}
+
+/* Player embed */
+.card-musica iframe {
+  border-radius: 12px;
+  width: 100%;
+  height: 80px; /* altura compacta para o embed de faixa */
+  border: none;
+}
+
+/* Placeholder caso não haja link */
+.player-placeholder {
+  width: 100%;
+  height: 80px;
+  background-color: #2a2a2a;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #666;
+  font-size: 0.8rem;
+}
+
+/* Ranking */
+#ranking-section {
+  width: 100%;
+  background-color: #1e1e1e;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+#ranking-section h2 {
+  margin-bottom: 15px;
+  color: #1DB954;
+}
+
+#ranking-lista {
+  list-style: none;
+  counter-reset: ranking;
+}
+
+#ranking-lista li {
+  counter-increment: ranking;
+  padding: 10px 0;
+  border-bottom: 1px solid #333;
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.95rem;
+}
+
+#ranking-lista li::before {
+  content: counter(ranking) "º ";
+  color: #1DB954;
+  font-weight: bold;
+  margin-right: 8px;
+}
+
+/* Botão reiniciar */
+#btn-reiniciar {
+  background-color: #1DB954;
+  color: #000;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+#btn-reiniciar:hover {
+  background-color: #1ed760;
+}
+
+footer {
+  margin-top: 40px;
+  color: #666;
+  font-size: 0.8rem;
+  text-align: center;
+}
